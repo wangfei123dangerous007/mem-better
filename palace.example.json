@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "created": "2026-12-07T00:00:00.000Z",
+  "updated": "2026-12-07T00:00:00.000Z",
+  "wings": {},
+  "fragments": [],
+  "strict": {
+    "forbiddenCommands": [
+      {
+        "id": "no-rf-root",
+        "pattern": "rm\\s+-rf\\s+/",
+        "description": "禁止递归删除根目录",
+        "severity": "critical"
+      },
+      {
+        "id": "no-format-drive",
+        "pattern": "format\\s+[A-Za-z]:",
+        "description": "禁止格式化盘符",
+        "severity": "critical"
+      }
+    ],
+    "rules": [
+      "执行删除操作前必须确认路径"
+    ]
+  }
+}

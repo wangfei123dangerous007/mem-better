@@ -1,0 +1,24 @@
+{
+  "name": "better-mem",
+  "version": "1.0.0",
+  "main": "skills/better-mem/scripts/palace.js",
+  "bin": {
+    "better-mem": "skills/better-mem/scripts/palace.js"
+  },
+  "scripts": {
+    "start": "node skills/better-mem/scripts/palace.js view",
+    "test": "node test/run.js"
+  },
+  "keywords": [
+    "claude-code",
+    "claude-code-skill",
+    "memory",
+    "long-term-memory",
+    "memory-palace"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=16"
+  }
+}
